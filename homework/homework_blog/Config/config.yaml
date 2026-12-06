@@ -1,0 +1,12 @@
+
+jwt:
+  secretkey: sunshinecai2026
+  
+server:
+  port: 8080
+
+database:
+  path: ./DataBase/database.db
+
+
+  

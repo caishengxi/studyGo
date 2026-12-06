@@ -1,0 +1,8 @@
+jwt:
+  secretkey: replace-with-a-long-random-secret
+
+server:
+  port: 8080
+
+database:
+  path: ./DataBase/database.db

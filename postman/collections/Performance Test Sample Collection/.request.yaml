@@ -1,0 +1,25 @@
+$kind: http-request
+name: ""
+url: http://localhost:8080/user/api/addpost
+method: POST
+body:
+  type: json
+  content: |-
+    {
+        "ID":20001,
+        "Title":"题目2",
+        "Content":"这是才起则的第一篇文章内容"
+
+
+    }
+auth:
+  type: jwt
+  credentials:
+    algorithm: HS256
+    isSecretBase64Encoded: false
+    payload: "{}"
+    addTokenTo: header
+    headerPrefix: Bearer
+    queryParamKey: token
+    header: "{}"
+order: 1000
